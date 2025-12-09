@@ -4,7 +4,7 @@ import {
   googleProvider, 
   githubProvider 
 } from '../firebase/firebase.config';
-import {
+import { 
   createUserWithEmailAndPassword,
   signInWithEmailAndPassword,
   signInWithPopup,
